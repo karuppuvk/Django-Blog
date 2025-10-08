@@ -1,0 +1,61 @@
+* {
+  font-family: sans-serif;
+  padding: 10px;
+}
+h1 {
+  font-size: 35px;
+  color: blue;
+}
+.bi {
+  /* margin-top: 20px; */
+  padding-top: 20px;
+}
+.bi a {
+  /* position: relative; */
+  /* left: 1300px; */
+  width: 100px;
+  /* height: 45px; */
+  padding: 10px;
+  color: white;
+  background-color: blue;
+  font-size: 20px;
+  text-decoration: none;
+  border-radius: 5px;
+
+  /* margin-bottom: 100px; */
+}
+/* .bi a:hover {
+  background-color: aqua;
+  color: black;
+} */
+.Blog {
+  margin-top: 50px;
+}
+.Blog img {
+  width: 900px;
+  height: 450px;
+  border-radius: 50px;
+}
+.Blog h2 {
+  font-size: 25px;
+  color: blue;
+}
+.Blog h4 {
+  font-size: 20px;
+  color: lightgray;
+}
+.Blog h3 {
+  font-size: 18px;
+  line-height: 30px;
+  word-spacing: 3px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.Blog a {
+  width: 100px;
+  padding: 10px;
+  background-color: blue;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  border-radius: 5px;
+}

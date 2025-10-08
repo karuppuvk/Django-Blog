@@ -1,0 +1,27 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Details</title>
+    <link rel="stylesheet" href="{%static 'css/blog_details.css'%}" />
+  </head>
+  <body>
+    <div class="bi"><a href="{%url 'index' %}">Back</a></div>
+    <!-- <h1>details page</h1> -->
+    <div class="Blog">
+      <!-- <h2>{{blog.id}}</h2> -->
+      <img src="{{ blog.image.url }}" alt="" />
+      <h2>{{blog.title}}</h2>
+      <h4>{{blog.date}}</h4>
+      <h3>{{blog.content}}</h3>
+      {% if user.is_authenticated %}
+      <a href="{% url 'update_blog' blog.id %}">Edit</a>
+      <a href="{% url 'delete_blog' blog.id %}">Delete</a>
+      {% endif %}
+    </div>
+
+    <!-- dont use a loop for a single object -->
+  </body>
+</html>

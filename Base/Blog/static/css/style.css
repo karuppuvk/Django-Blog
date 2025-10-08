@@ -1,0 +1,280 @@
+* {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #fff;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.links ul {
+  display: flex;
+  gap: 20px;
+}
+.links li {
+  list-style: none;
+}
+.links a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-weight: 500;
+}
+.links a:hover {
+  text-decoration: underline;
+  color: blue;
+  text-underline-offset: 5px;
+}
+.logo {
+  font-size: 32px;
+  color: blue;
+  font-weight: bold;
+}
+.parent {
+  margin-top: 50px;
+  padding: 0 50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 30px;
+  min-height: 60vh;
+}
+.blog {
+  width: 380px;
+  min-height: 400px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f6f4f1;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+.blog:hover {
+  transform: translateY(-5px);
+}
+.blog img {
+  width: 100%;
+  height: 200px;
+  border-radius: 5px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+.blog h2 {
+  margin: 10px 0;
+  font-size: 24px;
+}
+.blog h4 {
+  color: gray;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.blog h3 {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  font-weight: normal;
+}
+.blog a {
+  font-size: 24px;
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s ease color;
+}
+.blog a:hover {
+  color: blueviolet;
+}
+.addBlog a {
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+  font-weight: 500;
+}
+.addBlog a:hover {
+  text-decoration: underline;
+  color: blue;
+  text-underline-offset: 5px;
+}
+/* Categories styling */
+.categories ul {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+.categories a {
+  text-decoration: none;
+  color: #333;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background-color: #f0f0f0;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+.categories a:hover {
+  background-color: blue;
+  color: white;
+}
+/* Blog category label */
+.blog .category {
+  color: #666;
+  font-style: italic;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+}
+.footer {
+  margin-top: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 80px;
+  color: white;
+  background-color: black;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+  .parent {
+    padding: 0 30px;
+    justify-content: center;
+    gap: 25px;
+  }
+  .blog {
+    width: 350px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .navbar {
+    padding: 20px 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .parent {
+    padding: 0 20px;
+    gap: 25px;
+  }
+  .blog {
+    width: 320px;
+  }
+  .categories ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  .logo {
+    font-size: 28px;
+  }
+  .links ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .parent {
+    margin-top: 30px;
+    padding: 0 15px;
+    gap: 20px;
+  }
+  .blog {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  .categories ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .categories a {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .navbar {
+    padding: 15px;
+  }
+  .parent {
+    margin-top: 20px;
+    padding: 0 10px;
+  }
+  .blog {
+    padding: 15px;
+  }
+  .blog h2 {
+    font-size: 22px;
+  }
+  .blog h3 {
+    font-size: 15px;
+  }
+  .blog h4 {
+    font-size: 13px;
+  }
+  .blog a {
+    font-size: 22px;
+  }
+  .links a,
+  .addBlog a {
+    font-size: 16px;
+  }
+  .logo {
+    font-size: 26px;
+  }
+  .footer {
+    margin-top: 50px;
+    height: 60px;
+  }
+  .footer h2 {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .blog img {
+    height: 150px;
+  }
+  .blog {
+    min-height: 350px;
+  }
+  .links ul {
+    gap: 10px;
+  }
+  .logo {
+    font-size: 24px;
+  }
+}
+
+/* Ensure images are responsive */
+.blog img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Prevent horizontal scrolling */
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}

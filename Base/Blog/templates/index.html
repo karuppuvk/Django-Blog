@@ -1,0 +1,59 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog</title>
+    <link rel="stylesheet" href="{%static 'css/style.css'%}" />
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="logo">Blog</div>
+
+      <!-- Categories Section -->
+      <div class="categories">
+        <ul>
+          <li><a href="{% url 'index' %}">All Categories</a></li>
+          {% for category in categories %}
+          <li><a href="?category={{ category.id }}">{{ category.name }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      {% if user.is_authenticated %}
+      <div class="addBlog"><a href="{% url 'add_blog' %}">Add Blog</a></div>
+      {% endif %}
+
+      <div class="links">
+        <ul>
+          {% if user.is_authenticated and not user.is_superuser %}
+          <li><a href="{% url 'logout' %}">Logout</a></li>
+          {% else %}
+          <li><a href="{% url 'login' %}">Login</a></li>
+          <li><a href="{% url 'signup' %}">Signup</a></li>
+          {% endif %}
+        </ul>
+      </div>
+    </div>
+
+    <div class="parent">
+      {% for blog in blogs %}
+      <div class="blog">
+        {% if blog.image %}
+        <img src="{{ blog.image.url }}" alt="Blog Image" />
+        {% endif %}
+        <h2><a href="{% url 'blog_details' blog.id %}">{{ blog.title }}</a></h2>
+        <h4>{{ blog.date }}</h4>
+        <h3>{{ blog.content|truncatewords:10 }}</h3>
+        <!-- Display category for each blog -->
+        <p class="category">Category: {{ blog.category.name }}</p>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="footer">
+      <h2>Vk Blogs 2025@registered</h2>
+    </div>
+  </body>
+</html>

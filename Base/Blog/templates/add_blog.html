@@ -1,0 +1,19 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Blog</title>
+    <link rel="stylesheet" href="{%static 'css/add_blog.css'%}" />
+  </head>
+  <body>
+    <h2>Create Blog Post</h2>
+    <div class="parent">
+      <form method="post" enctype="multipart/form-data">
+        {%csrf_token%} {{form.as_p}}
+        <button type="submit">Publish</button>
+      </form>
+    </div>
+  </body>
+</html>
